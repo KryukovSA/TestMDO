@@ -1,1 +1,0 @@
-/usr/bin/cc CMakeFiles/http_server.dir/src/main.c.o CMakeFiles/http_server.dir/src/http_server.c.o CMakeFiles/http_server.dir/platform/platform_linux.c.o -o http_server  -lpthread

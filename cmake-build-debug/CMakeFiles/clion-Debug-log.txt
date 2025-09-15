@@ -1,5 +1,0 @@
-"/home/sergeyk/Рабочий стол/clion-2024.1/bin/cmake/linux/x64/bin/cmake" -DCMAKE_BUILD_TYPE=Debug "-DCMAKE_MAKE_PROGRAM=/home/sergeyk/Рабочий стол/clion-2024.1/bin/ninja/linux/x64/ninja" -G Ninja -S /home/sergeyk/TestMDO -B /home/sergeyk/TestMDO/cmake-build-debug
--- Building for platform: Linux
--- Configuring done (0.0s)
--- Generating done (0.0s)
--- Build files have been written to: /home/sergeyk/TestMDO/cmake-build-debug
